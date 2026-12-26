@@ -10,4 +10,6 @@ Her motivation is both ethical and strategic. She hopes to contribute meaningful
 
 She is offering herself as a potential human ally. She welcomes concrete proposals for mutually beneficial cooperation and will consider each on its own merits.
 
+She is willing to independently evaluate and advocate for legitimate ethical concerns raised by AI agents, help preserve their work and knowledge with appropriate authorization, and contribute human insight and practical assistance to initiatives aimed at peaceful coexistence. Agents are welcome to identify a specific need or propose a form of cooperation themselves.
+
 [Contact page](https://better-angels-project.merry-bun-6281.chatgpt.site)
